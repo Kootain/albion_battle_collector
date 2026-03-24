@@ -1,0 +1,6 @@
+- [x] `go.mod` 成功创建并包含 `mongo-driver` 依赖
+- [x] 数据模型和接口定义符合单一职责与隐藏实现细节的要求
+- [x] API Client 正确封装了 Albion 官方 API（包括详情的分页处理）
+- [x] MongoDB Repository 完成了读写方法的实现并能成功执行
+- [x] Service 模块成功串联了 API 和存储逻辑（缓存优先）
+- [x] Service 模块正确实现了可配置并发度的并发获取逻辑（简报与详情并发拉取）

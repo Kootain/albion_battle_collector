@@ -1,0 +1,4807 @@
+[
+    {
+        "numberOfParticipants": 4,
+        "groupMemberCount": 6,
+        "EventId": 453584403,
+        "TimeStamp": "2026-03-21T14:33:16.535831100Z",
+        "Version": 4,
+        "Killer": {
+            "AverageItemPower": 1531.45837,
+            "Equipment": {
+                "MainHand": {
+                    "Type": "T6_2H_CROSSBOW_CANNON_AVALON@2",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "OffHand": null,
+                "Head": {
+                    "Type": "T6_HEAD_LEATHER_SET3@2",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Armor": {
+                    "Type": "T4_ARMOR_CLOTH_FEY@3",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Shoes": {
+                    "Type": "T7_SHOES_LEATHER_SET1@1",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Bag": {
+                    "Type": "T6_BAG@1",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Cape": {
+                    "Type": "T4_CAPEITEM_MORGANA@3",
+                    "Count": 1,
+                    "Quality": 3,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Mount": {
+                    "Type": "T6_MOUNT_HORSE",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Potion": {
+                    "Type": "T7_POTION_REVIVE",
+                    "Count": 7,
+                    "Quality": 0,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Food": {
+                    "Type": "T8_MEAL_STEW@1",
+                    "Count": 1,
+                    "Quality": 0,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                }
+            },
+            "Inventory": [],
+            "Name": "Beartwo",
+            "Id": "wb3GF8XjSSmSAbjjtfu-NQ",
+            "GuildName": "A-W KING",
+            "GuildId": "Ej5qn4vsRp-jOOIzd9mjLA",
+            "AllianceName": "",
+            "AllianceId": "",
+            "AllianceTag": "",
+            "Avatar": "AVATAR_AJ_ECONOMY_01",
+            "AvatarRing": "AVATARRING_ADC_TOKENLOCKED_ARCANE",
+            "DeathFame": 0,
+            "KillFame": 15871,
+            "FameRatio": 158710.00,
+            "LifetimeStatistics": {
+                "PvE": {
+                    "Total": 0,
+                    "Royal": 0,
+                    "Outlands": 0,
+                    "Avalon": 0,
+                    "Hellgate": 0,
+                    "CorruptedDungeon": 0,
+                    "Mists": 0
+                },
+                "Gathering": {
+                    "Fiber": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Hide": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Ore": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Rock": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Wood": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "All": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    }
+                },
+                "Crafting": {
+                    "Total": 0,
+                    "Royal": 0,
+                    "Outlands": 0,
+                    "Avalon": 0
+                },
+                "CrystalLeague": 0,
+                "FishingFame": 0,
+                "FarmingFame": 0,
+                "Timestamp": null
+            }
+        },
+        "Victim": {
+            "AverageItemPower": 1524.42517,
+            "Equipment": {
+                "MainHand": {
+                    "Type": "T4_2H_DUALAXE_KEEPER@3",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "OffHand": null,
+                "Head": {
+                    "Type": "T7_HEAD_CLOTH_SET1",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Armor": {
+                    "Type": "T4_ARMOR_LEATHER_HELL@3",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Shoes": {
+                    "Type": "T6_SHOES_CLOTH_AVALON@1",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Bag": null,
+                "Cape": {
+                    "Type": "T4_CAPEITEM_SMUGGLER@3",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Mount": {
+                    "Type": "T5_MOUNT_HORSE",
+                    "Count": 1,
+                    "Quality": 2,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Potion": {
+                    "Type": "T7_POTION_REVIVE",
+                    "Count": 5,
+                    "Quality": 0,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Food": null
+            },
+            "Inventory": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            "Name": "MOSPY1",
+            "Id": "CwWXYaFSQ06kfho6NIwAag",
+            "GuildName": "",
+            "GuildId": "",
+            "AllianceName": "",
+            "AllianceId": "",
+            "AllianceTag": "",
+            "Avatar": "GVGSEASON_30_CRYSTAL",
+            "AvatarRing": "AVATARRING_AJ_CREATURES_01",
+            "DeathFame": 95229,
+            "KillFame": 0,
+            "FameRatio": 0.00,
+            "LifetimeStatistics": {
+                "PvE": {
+                    "Total": 0,
+                    "Royal": 0,
+                    "Outlands": 0,
+                    "Avalon": 0,
+                    "Hellgate": 0,
+                    "CorruptedDungeon": 0,
+                    "Mists": 0
+                },
+                "Gathering": {
+                    "Fiber": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Hide": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Ore": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Rock": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Wood": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "All": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    }
+                },
+                "Crafting": {
+                    "Total": 0,
+                    "Royal": 0,
+                    "Outlands": 0,
+                    "Avalon": 0
+                },
+                "CrystalLeague": 0,
+                "FishingFame": 0,
+                "FarmingFame": 0,
+                "Timestamp": null
+            }
+        },
+        "TotalVictimKillFame": 95229,
+        "Location": null,
+        "Participants": [
+            {
+                "AverageItemPower": 1442.10413,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T6_2H_BOW_AVALON@2",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": {
+                        "Type": "T5_HEAD_LEATHER_SET3@2",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Armor": {
+                        "Type": "T6_ARMOR_CLOTH_SET1@1",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Shoes": {
+                        "Type": "T5_SHOES_LEATHER_SET1@2",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Bag": {
+                        "Type": "T5_BAG@2",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Cape": {
+                        "Type": "T4_CAPEITEM_SMUGGLER@3",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Mount": {
+                        "Type": "T5_MOUNT_HORSE",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Potion": {
+                        "Type": "T7_POTION_REVIVE",
+                        "Count": 3,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Food": {
+                        "Type": "T8_MEAL_STEW@1",
+                        "Count": 1,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    }
+                },
+                "Inventory": [],
+                "Name": "YourfaThre",
+                "Id": "UdMY60XxTAydd4HHq80vPw",
+                "GuildName": "Crazybabys",
+                "GuildId": "EPK7EdaGTe-al9PkplUVQw",
+                "AllianceName": "RAO",
+                "AllianceId": "qP9fEy8VSM-Z-EpzoiFAqA",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_AJ_CREATURES_01",
+                "AvatarRing": "AVATARRING_AJ_CREATURES_01",
+                "DeathFame": 0,
+                "KillFame": 0,
+                "FameRatio": 0.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                },
+                "DamageDone": 1180.0,
+                "SupportHealingDone": 0.0
+            },
+            {
+                "AverageItemPower": 1531.45837,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T6_2H_CROSSBOW_CANNON_AVALON@2",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": {
+                        "Type": "T6_HEAD_LEATHER_SET3@2",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Armor": {
+                        "Type": "T4_ARMOR_CLOTH_FEY@3",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Shoes": {
+                        "Type": "T7_SHOES_LEATHER_SET1@1",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Bag": {
+                        "Type": "T6_BAG@1",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Cape": {
+                        "Type": "T4_CAPEITEM_MORGANA@3",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Mount": {
+                        "Type": "T6_MOUNT_HORSE",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Potion": {
+                        "Type": "T7_POTION_REVIVE",
+                        "Count": 7,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Food": {
+                        "Type": "T8_MEAL_STEW@1",
+                        "Count": 1,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    }
+                },
+                "Inventory": [],
+                "Name": "Beartwo",
+                "Id": "wb3GF8XjSSmSAbjjtfu-NQ",
+                "GuildName": "A-W KING",
+                "GuildId": "Ej5qn4vsRp-jOOIzd9mjLA",
+                "AllianceName": "",
+                "AllianceId": "",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_AJ_ECONOMY_01",
+                "AvatarRing": "AVATARRING_ADC_TOKENLOCKED_ARCANE",
+                "DeathFame": 0,
+                "KillFame": 0,
+                "FameRatio": 0.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                },
+                "DamageDone": 1132.0,
+                "SupportHealingDone": 0.0
+            },
+            {
+                "AverageItemPower": 1397.87842,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T5_2H_BOW_AVALON@3",
+                        "Count": 1,
+                        "Quality": 2,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": {
+                        "Type": "T6_HEAD_LEATHER_SET3@1",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Armor": {
+                        "Type": "T6_ARMOR_CLOTH_SET1@1",
+                        "Count": 1,
+                        "Quality": 2,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Shoes": {
+                        "Type": "T6_SHOES_LEATHER_SET1@1",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Bag": {
+                        "Type": "T6_BAG",
+                        "Count": 1,
+                        "Quality": 1,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Cape": {
+                        "Type": "T4_CAPEITEM_SMUGGLER@2",
+                        "Count": 1,
+                        "Quality": 2,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Mount": {
+                        "Type": "T5_MOUNT_HORSE",
+                        "Count": 1,
+                        "Quality": 1,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Potion": {
+                        "Type": "T7_POTION_REVIVE",
+                        "Count": 3,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Food": {
+                        "Type": "T8_MEAL_STEW",
+                        "Count": 1,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    }
+                },
+                "Inventory": [],
+                "Name": "biejiaola1",
+                "Id": "ygKWua_XRFyfYexJ6tu18g",
+                "GuildName": "Crazybabys",
+                "GuildId": "EPK7EdaGTe-al9PkplUVQw",
+                "AllianceName": "RAO",
+                "AllianceId": "qP9fEy8VSM-Z-EpzoiFAqA",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_02",
+                "AvatarRing": "AVATARRING_AJ_CREATURES_01",
+                "DeathFame": 0,
+                "KillFame": 0,
+                "FameRatio": 0.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                },
+                "DamageDone": 905.0,
+                "SupportHealingDone": 0.0
+            },
+            {
+                "AverageItemPower": 1373.49756,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T5_2H_FIRE_RINGPAIR_AVALON@2",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": {
+                        "Type": "T6_HEAD_CLOTH_KEEPER",
+                        "Count": 1,
+                        "Quality": 1,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Armor": {
+                        "Type": "T4_ARMOR_LEATHER_ROYAL@3",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Shoes": {
+                        "Type": "T6_SHOES_LEATHER_SET1@1",
+                        "Count": 1,
+                        "Quality": 2,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Bag": {
+                        "Type": "T4_BAG@2",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Cape": {
+                        "Type": "T4_CAPEITEM_SMUGGLER@3",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Mount": {
+                        "Type": "T5_MOUNT_HORSE",
+                        "Count": 1,
+                        "Quality": 2,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Potion": {
+                        "Type": "T7_POTION_REVIVE",
+                        "Count": 4,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Food": {
+                        "Type": "T7_MEAL_OMELETTE",
+                        "Count": 2,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    }
+                },
+                "Inventory": [],
+                "Name": "lobel",
+                "Id": "C8k82AWkQcaAmZ3SfdDUcQ",
+                "GuildName": "A-W KING",
+                "GuildId": "Ej5qn4vsRp-jOOIzd9mjLA",
+                "AllianceName": "",
+                "AllianceId": "",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_02",
+                "AvatarRing": "RING1",
+                "DeathFame": 0,
+                "KillFame": 0,
+                "FameRatio": 0.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                },
+                "DamageDone": 452.0,
+                "SupportHealingDone": 0.0
+            }
+        ],
+        "GroupMembers": [
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T6_2H_CROSSBOW_CANNON_AVALON@2",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "Beartwo",
+                "Id": "wb3GF8XjSSmSAbjjtfu-NQ",
+                "GuildName": "A-W KING",
+                "GuildId": "Ej5qn4vsRp-jOOIzd9mjLA",
+                "AllianceName": "",
+                "AllianceId": "",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_AJ_ECONOMY_01",
+                "AvatarRing": "AVATARRING_ADC_TOKENLOCKED_ARCANE",
+                "DeathFame": 0,
+                "KillFame": 15871,
+                "FameRatio": 158710.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            },
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T5_2H_FIRE_RINGPAIR_AVALON@2",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "lobel",
+                "Id": "C8k82AWkQcaAmZ3SfdDUcQ",
+                "GuildName": "A-W KING",
+                "GuildId": "Ej5qn4vsRp-jOOIzd9mjLA",
+                "AllianceName": "",
+                "AllianceId": "",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_02",
+                "AvatarRing": "RING1",
+                "DeathFame": 0,
+                "KillFame": 15871,
+                "FameRatio": 158710.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            },
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T5_2H_BOW_AVALON@3",
+                        "Count": 1,
+                        "Quality": 2,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "biejiaola1",
+                "Id": "ygKWua_XRFyfYexJ6tu18g",
+                "GuildName": "Crazybabys",
+                "GuildId": "EPK7EdaGTe-al9PkplUVQw",
+                "AllianceName": "RAO",
+                "AllianceId": "qP9fEy8VSM-Z-EpzoiFAqA",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_02",
+                "AvatarRing": "AVATARRING_AJ_CREATURES_01",
+                "DeathFame": 0,
+                "KillFame": 15871,
+                "FameRatio": 158710.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            },
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T6_2H_POLEHAMMER@1",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "BaoZzzz",
+                "Id": "4fws61YlSiSUEMUur6_Hfw",
+                "GuildName": "MENGXIN",
+                "GuildId": "FrgtpyejSqa2_zyM4WyXFQ",
+                "AllianceName": "OK",
+                "AllianceId": "vE2HbWprSBOt5LSFrkOZ3g",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_11",
+                "AvatarRing": "AVATARRING_ADC_AUG2019",
+                "DeathFame": 0,
+                "KillFame": 15871,
+                "FameRatio": 158710.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            },
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T5_MAIN_HOLYSTAFF_AVALON@3",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "sHoW3166",
+                "Id": "494pwvTATeWUkhTlpZZZ6A",
+                "GuildName": "Garden babys",
+                "GuildId": "8CsnzUAVR8C3G_DFU8L4Vg",
+                "AllianceName": "WCNM",
+                "AllianceId": "CpDk9RBqSvWstfLhTtj2Ng",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_05",
+                "AvatarRing": "AVATARRING_ADC_AUG2019",
+                "DeathFame": 0,
+                "KillFame": 15871,
+                "FameRatio": 158710.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            },
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T6_2H_BOW_AVALON@2",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "YourfaThre",
+                "Id": "UdMY60XxTAydd4HHq80vPw",
+                "GuildName": "Crazybabys",
+                "GuildId": "EPK7EdaGTe-al9PkplUVQw",
+                "AllianceName": "RAO",
+                "AllianceId": "qP9fEy8VSM-Z-EpzoiFAqA",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_AJ_CREATURES_01",
+                "AvatarRing": "AVATARRING_AJ_CREATURES_01",
+                "DeathFame": 0,
+                "KillFame": 15871,
+                "FameRatio": 158710.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            }
+        ],
+        "GvGMatch": null,
+        "BattleId": 453584403,
+        "KillArea": "OPEN_WORLD",
+        "Category": null,
+        "Type": "KILL"
+    },
+    {
+        "numberOfParticipants": 4,
+        "groupMemberCount": 7,
+        "EventId": 453584540,
+        "TimeStamp": "2026-03-21T14:33:37.900729700Z",
+        "Version": 4,
+        "Killer": {
+            "AverageItemPower": 1531.45837,
+            "Equipment": {
+                "MainHand": {
+                    "Type": "T6_2H_CROSSBOW_CANNON_AVALON@2",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "OffHand": null,
+                "Head": {
+                    "Type": "T6_HEAD_LEATHER_SET3@2",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Armor": {
+                    "Type": "T4_ARMOR_CLOTH_FEY@3",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Shoes": {
+                    "Type": "T7_SHOES_LEATHER_SET1@1",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Bag": {
+                    "Type": "T6_BAG@1",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Cape": {
+                    "Type": "T4_CAPEITEM_MORGANA@3",
+                    "Count": 1,
+                    "Quality": 3,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Mount": {
+                    "Type": "T6_MOUNT_HORSE",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Potion": {
+                    "Type": "T7_POTION_REVIVE",
+                    "Count": 7,
+                    "Quality": 0,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Food": {
+                    "Type": "T8_MEAL_STEW@1",
+                    "Count": 1,
+                    "Quality": 0,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                }
+            },
+            "Inventory": [],
+            "Name": "Beartwo",
+            "Id": "wb3GF8XjSSmSAbjjtfu-NQ",
+            "GuildName": "A-W KING",
+            "GuildId": "Ej5qn4vsRp-jOOIzd9mjLA",
+            "AllianceName": "",
+            "AllianceId": "",
+            "AllianceTag": "",
+            "Avatar": "AVATAR_AJ_ECONOMY_01",
+            "AvatarRing": "AVATARRING_ADC_TOKENLOCKED_ARCANE",
+            "DeathFame": 0,
+            "KillFame": 14780,
+            "FameRatio": 147800.00,
+            "LifetimeStatistics": {
+                "PvE": {
+                    "Total": 0,
+                    "Royal": 0,
+                    "Outlands": 0,
+                    "Avalon": 0,
+                    "Hellgate": 0,
+                    "CorruptedDungeon": 0,
+                    "Mists": 0
+                },
+                "Gathering": {
+                    "Fiber": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Hide": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Ore": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Rock": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Wood": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "All": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    }
+                },
+                "Crafting": {
+                    "Total": 0,
+                    "Royal": 0,
+                    "Outlands": 0,
+                    "Avalon": 0
+                },
+                "CrystalLeague": 0,
+                "FishingFame": 0,
+                "FarmingFame": 0,
+                "Timestamp": null
+            }
+        },
+        "Victim": {
+            "AverageItemPower": 1500.3385,
+            "Equipment": {
+                "MainHand": {
+                    "Type": "T4_MAIN_HOLYSTAFF_AVALON@3",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "OffHand": {
+                    "Type": "T5_OFF_HORN_KEEPER@2",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Head": {
+                    "Type": "T6_HEAD_CLOTH_SET1@1",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Armor": {
+                    "Type": "T6_ARMOR_LEATHER_UNDEAD@1",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Shoes": {
+                    "Type": "T7_SHOES_PLATE_SET2",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Bag": {
+                    "Type": "T5_BAG",
+                    "Count": 1,
+                    "Quality": 1,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Cape": {
+                    "Type": "T4_CAPEITEM_FW_LYMHURST@3",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Mount": {
+                    "Type": "T6_MOUNT_HORSE",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Potion": {
+                    "Type": "T7_POTION_REVIVE",
+                    "Count": 4,
+                    "Quality": 0,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Food": {
+                    "Type": "T7_MEAL_OMELETTE",
+                    "Count": 3,
+                    "Quality": 0,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                }
+            },
+            "Inventory": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            "Name": "MRBAEJUNGLE",
+            "Id": "iQg9uR7RQ8qMDIPruODN8A",
+            "GuildName": "MANIFEST",
+            "GuildId": "IgQJCDNlR6GjsvBuvM6QIQ",
+            "AllianceName": "",
+            "AllianceId": "",
+            "AllianceTag": "",
+            "Avatar": "GVGSEASON_29_CRYSTAL",
+            "AvatarRing": "AVATARRING_ARENA_GOLD1",
+            "DeathFame": 103464,
+            "KillFame": 0,
+            "FameRatio": 0.00,
+            "LifetimeStatistics": {
+                "PvE": {
+                    "Total": 0,
+                    "Royal": 0,
+                    "Outlands": 0,
+                    "Avalon": 0,
+                    "Hellgate": 0,
+                    "CorruptedDungeon": 0,
+                    "Mists": 0
+                },
+                "Gathering": {
+                    "Fiber": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Hide": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Ore": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Rock": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Wood": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "All": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    }
+                },
+                "Crafting": {
+                    "Total": 0,
+                    "Royal": 0,
+                    "Outlands": 0,
+                    "Avalon": 0
+                },
+                "CrystalLeague": 0,
+                "FishingFame": 0,
+                "FarmingFame": 0,
+                "Timestamp": null
+            }
+        },
+        "TotalVictimKillFame": 103464,
+        "Location": null,
+        "Participants": [
+            {
+                "AverageItemPower": 1442.10413,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T6_2H_BOW_AVALON@2",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": {
+                        "Type": "T5_HEAD_LEATHER_SET3@2",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Armor": {
+                        "Type": "T6_ARMOR_CLOTH_SET1@1",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Shoes": {
+                        "Type": "T5_SHOES_LEATHER_SET1@2",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Bag": {
+                        "Type": "T5_BAG@2",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Cape": {
+                        "Type": "T4_CAPEITEM_SMUGGLER@3",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Mount": {
+                        "Type": "T5_MOUNT_HORSE",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Potion": {
+                        "Type": "T7_POTION_REVIVE",
+                        "Count": 3,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Food": {
+                        "Type": "T8_MEAL_STEW@1",
+                        "Count": 1,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    }
+                },
+                "Inventory": [],
+                "Name": "YourfaThre",
+                "Id": "UdMY60XxTAydd4HHq80vPw",
+                "GuildName": "Crazybabys",
+                "GuildId": "EPK7EdaGTe-al9PkplUVQw",
+                "AllianceName": "RAO",
+                "AllianceId": "qP9fEy8VSM-Z-EpzoiFAqA",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_AJ_CREATURES_01",
+                "AvatarRing": "AVATARRING_AJ_CREATURES_01",
+                "DeathFame": 0,
+                "KillFame": 0,
+                "FameRatio": 0.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                },
+                "DamageDone": 946.0,
+                "SupportHealingDone": 0.0
+            },
+            {
+                "AverageItemPower": 1397.87842,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T5_2H_BOW_AVALON@3",
+                        "Count": 1,
+                        "Quality": 2,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": {
+                        "Type": "T6_HEAD_LEATHER_SET3@1",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Armor": {
+                        "Type": "T6_ARMOR_CLOTH_SET1@1",
+                        "Count": 1,
+                        "Quality": 2,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Shoes": {
+                        "Type": "T6_SHOES_LEATHER_SET1@1",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Bag": {
+                        "Type": "T6_BAG",
+                        "Count": 1,
+                        "Quality": 1,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Cape": {
+                        "Type": "T4_CAPEITEM_SMUGGLER@2",
+                        "Count": 1,
+                        "Quality": 2,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Mount": {
+                        "Type": "T5_MOUNT_HORSE",
+                        "Count": 1,
+                        "Quality": 1,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Potion": {
+                        "Type": "T7_POTION_REVIVE",
+                        "Count": 3,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Food": {
+                        "Type": "T8_MEAL_STEW",
+                        "Count": 1,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    }
+                },
+                "Inventory": [],
+                "Name": "biejiaola1",
+                "Id": "ygKWua_XRFyfYexJ6tu18g",
+                "GuildName": "Crazybabys",
+                "GuildId": "EPK7EdaGTe-al9PkplUVQw",
+                "AllianceName": "RAO",
+                "AllianceId": "qP9fEy8VSM-Z-EpzoiFAqA",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_02",
+                "AvatarRing": "AVATARRING_AJ_CREATURES_01",
+                "DeathFame": 0,
+                "KillFame": 0,
+                "FameRatio": 0.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                },
+                "DamageDone": 901.0,
+                "SupportHealingDone": 0.0
+            },
+            {
+                "AverageItemPower": 1531.45837,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T6_2H_CROSSBOW_CANNON_AVALON@2",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": {
+                        "Type": "T6_HEAD_LEATHER_SET3@2",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Armor": {
+                        "Type": "T4_ARMOR_CLOTH_FEY@3",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Shoes": {
+                        "Type": "T7_SHOES_LEATHER_SET1@1",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Bag": {
+                        "Type": "T6_BAG@1",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Cape": {
+                        "Type": "T4_CAPEITEM_MORGANA@3",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Mount": {
+                        "Type": "T6_MOUNT_HORSE",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Potion": {
+                        "Type": "T7_POTION_REVIVE",
+                        "Count": 7,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Food": {
+                        "Type": "T8_MEAL_STEW@1",
+                        "Count": 1,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    }
+                },
+                "Inventory": [],
+                "Name": "Beartwo",
+                "Id": "wb3GF8XjSSmSAbjjtfu-NQ",
+                "GuildName": "A-W KING",
+                "GuildId": "Ej5qn4vsRp-jOOIzd9mjLA",
+                "AllianceName": "",
+                "AllianceId": "",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_AJ_ECONOMY_01",
+                "AvatarRing": "AVATARRING_ADC_TOKENLOCKED_ARCANE",
+                "DeathFame": 0,
+                "KillFame": 0,
+                "FameRatio": 0.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                },
+                "DamageDone": 758.0,
+                "SupportHealingDone": 0.0
+            },
+            {
+                "AverageItemPower": 1411.8584,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T6_2H_POLEHAMMER@1",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": {
+                        "Type": "T5_HEAD_PLATE_KEEPER@2",
+                        "Count": 1,
+                        "Quality": 1,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Armor": {
+                        "Type": "T6_ARMOR_PLATE_AVALON@2",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Shoes": {
+                        "Type": "T5_SHOES_PLATE_KEEPER@2",
+                        "Count": 1,
+                        "Quality": 2,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Bag": {
+                        "Type": "T6_BAG",
+                        "Count": 1,
+                        "Quality": 1,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Cape": {
+                        "Type": "T4_CAPEITEM_SMUGGLER@2",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Mount": {
+                        "Type": "T5_MOUNT_HORSE",
+                        "Count": 1,
+                        "Quality": 1,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Potion": {
+                        "Type": "T6_POTION_TORNADO",
+                        "Count": 9,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Food": {
+                        "Type": "T8_MEAL_SANDWICH",
+                        "Count": 2,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    }
+                },
+                "Inventory": [],
+                "Name": "BaoZzzz",
+                "Id": "4fws61YlSiSUEMUur6_Hfw",
+                "GuildName": "MENGXIN",
+                "GuildId": "FrgtpyejSqa2_zyM4WyXFQ",
+                "AllianceName": "OK",
+                "AllianceId": "vE2HbWprSBOt5LSFrkOZ3g",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_11",
+                "AvatarRing": "AVATARRING_ADC_AUG2019",
+                "DeathFame": 0,
+                "KillFame": 0,
+                "FameRatio": 0.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                },
+                "DamageDone": 354.0,
+                "SupportHealingDone": 0.0
+            }
+        ],
+        "GroupMembers": [
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T5_MAIN_HOLYSTAFF_AVALON@3",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "sHoW3166",
+                "Id": "494pwvTATeWUkhTlpZZZ6A",
+                "GuildName": "Garden babys",
+                "GuildId": "8CsnzUAVR8C3G_DFU8L4Vg",
+                "AllianceName": "WCNM",
+                "AllianceId": "CpDk9RBqSvWstfLhTtj2Ng",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_05",
+                "AvatarRing": "AVATARRING_ADC_AUG2019",
+                "DeathFame": 0,
+                "KillFame": 14780,
+                "FameRatio": 147800.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            },
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T6_2H_BOW_AVALON@2",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "YourfaThre",
+                "Id": "UdMY60XxTAydd4HHq80vPw",
+                "GuildName": "Crazybabys",
+                "GuildId": "EPK7EdaGTe-al9PkplUVQw",
+                "AllianceName": "RAO",
+                "AllianceId": "qP9fEy8VSM-Z-EpzoiFAqA",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_AJ_CREATURES_01",
+                "AvatarRing": "AVATARRING_AJ_CREATURES_01",
+                "DeathFame": 0,
+                "KillFame": 14780,
+                "FameRatio": 147800.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            },
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T6_2H_CROSSBOW_CANNON_AVALON@2",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "Beartwo",
+                "Id": "wb3GF8XjSSmSAbjjtfu-NQ",
+                "GuildName": "A-W KING",
+                "GuildId": "Ej5qn4vsRp-jOOIzd9mjLA",
+                "AllianceName": "",
+                "AllianceId": "",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_AJ_ECONOMY_01",
+                "AvatarRing": "AVATARRING_ADC_TOKENLOCKED_ARCANE",
+                "DeathFame": 0,
+                "KillFame": 14780,
+                "FameRatio": 147800.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            },
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T6_2H_POLEHAMMER@1",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "BaoZzzz",
+                "Id": "4fws61YlSiSUEMUur6_Hfw",
+                "GuildName": "MENGXIN",
+                "GuildId": "FrgtpyejSqa2_zyM4WyXFQ",
+                "AllianceName": "OK",
+                "AllianceId": "vE2HbWprSBOt5LSFrkOZ3g",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_11",
+                "AvatarRing": "AVATARRING_ADC_AUG2019",
+                "DeathFame": 0,
+                "KillFame": 14780,
+                "FameRatio": 147800.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            },
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T6_2H_ARCANESTAFF@1",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "Kootain",
+                "Id": "XjCAvUcLQgCQn02fb7k9Fg",
+                "GuildName": "All The Villains",
+                "GuildId": "FSLSXN3LR5y_ENtf5KIcjw",
+                "AllianceName": "MEPD",
+                "AllianceId": "ibax7wH0QQCMbA1yYUJFOg",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_05",
+                "AvatarRing": "RING1",
+                "DeathFame": 0,
+                "KillFame": 14780,
+                "FameRatio": 147800.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            },
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T5_2H_BOW_AVALON@3",
+                        "Count": 1,
+                        "Quality": 2,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "biejiaola1",
+                "Id": "ygKWua_XRFyfYexJ6tu18g",
+                "GuildName": "Crazybabys",
+                "GuildId": "EPK7EdaGTe-al9PkplUVQw",
+                "AllianceName": "RAO",
+                "AllianceId": "qP9fEy8VSM-Z-EpzoiFAqA",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_02",
+                "AvatarRing": "AVATARRING_AJ_CREATURES_01",
+                "DeathFame": 0,
+                "KillFame": 14780,
+                "FameRatio": 147800.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            },
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T5_2H_FIRE_RINGPAIR_AVALON@2",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "lobel",
+                "Id": "C8k82AWkQcaAmZ3SfdDUcQ",
+                "GuildName": "A-W KING",
+                "GuildId": "Ej5qn4vsRp-jOOIzd9mjLA",
+                "AllianceName": "",
+                "AllianceId": "",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_02",
+                "AvatarRing": "RING1",
+                "DeathFame": 0,
+                "KillFame": 14780,
+                "FameRatio": 147800.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            }
+        ],
+        "GvGMatch": null,
+        "BattleId": 453584403,
+        "KillArea": "OPEN_WORLD",
+        "Category": null,
+        "Type": "KILL"
+    },
+    {
+        "numberOfParticipants": 4,
+        "groupMemberCount": 7,
+        "EventId": 453584659,
+        "TimeStamp": "2026-03-21T14:33:54.328899500Z",
+        "Version": 4,
+        "Killer": {
+            "AverageItemPower": 1442.10413,
+            "Equipment": {
+                "MainHand": {
+                    "Type": "T6_2H_BOW_AVALON@2",
+                    "Count": 1,
+                    "Quality": 3,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "OffHand": null,
+                "Head": {
+                    "Type": "T5_HEAD_LEATHER_SET3@2",
+                    "Count": 1,
+                    "Quality": 3,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Armor": {
+                    "Type": "T6_ARMOR_CLOTH_SET1@1",
+                    "Count": 1,
+                    "Quality": 3,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Shoes": {
+                    "Type": "T5_SHOES_LEATHER_SET1@2",
+                    "Count": 1,
+                    "Quality": 3,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Bag": {
+                    "Type": "T5_BAG@2",
+                    "Count": 1,
+                    "Quality": 3,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Cape": {
+                    "Type": "T4_CAPEITEM_SMUGGLER@3",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Mount": {
+                    "Type": "T5_MOUNT_HORSE",
+                    "Count": 1,
+                    "Quality": 3,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Potion": {
+                    "Type": "T7_POTION_REVIVE",
+                    "Count": 3,
+                    "Quality": 0,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Food": {
+                    "Type": "T8_MEAL_STEW@1",
+                    "Count": 1,
+                    "Quality": 0,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                }
+            },
+            "Inventory": [],
+            "Name": "YourfaThre",
+            "Id": "UdMY60XxTAydd4HHq80vPw",
+            "GuildName": "Crazybabys",
+            "GuildId": "EPK7EdaGTe-al9PkplUVQw",
+            "AllianceName": "RAO",
+            "AllianceId": "qP9fEy8VSM-Z-EpzoiFAqA",
+            "AllianceTag": "",
+            "Avatar": "AVATAR_AJ_CREATURES_01",
+            "AvatarRing": "AVATARRING_AJ_CREATURES_01",
+            "DeathFame": 0,
+            "KillFame": 12817,
+            "FameRatio": 128170.00,
+            "LifetimeStatistics": {
+                "PvE": {
+                    "Total": 0,
+                    "Royal": 0,
+                    "Outlands": 0,
+                    "Avalon": 0,
+                    "Hellgate": 0,
+                    "CorruptedDungeon": 0,
+                    "Mists": 0
+                },
+                "Gathering": {
+                    "Fiber": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Hide": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Ore": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Rock": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Wood": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "All": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    }
+                },
+                "Crafting": {
+                    "Total": 0,
+                    "Royal": 0,
+                    "Outlands": 0,
+                    "Avalon": 0
+                },
+                "CrystalLeague": 0,
+                "FishingFame": 0,
+                "FarmingFame": 0,
+                "Timestamp": null
+            }
+        },
+        "Victim": {
+            "AverageItemPower": 1406.17578,
+            "Equipment": {
+                "MainHand": {
+                    "Type": "T5_2H_SCYTHE_HELL@2",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "OffHand": null,
+                "Head": {
+                    "Type": "T5_HEAD_LEATHER_MORGANA@2",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Armor": {
+                    "Type": "T6_ARMOR_LEATHER_HELL@1",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Shoes": {
+                    "Type": "T6_SHOES_CLOTH_SET1@1",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Bag": {
+                    "Type": "T6_BAG",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Cape": {
+                    "Type": "T4_CAPEITEM_FW_LYMHURST@3",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Mount": {
+                    "Type": "T5_MOUNT_HORSE",
+                    "Count": 1,
+                    "Quality": 4,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Potion": {
+                    "Type": "T7_POTION_REVIVE",
+                    "Count": 3,
+                    "Quality": 0,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                },
+                "Food": {
+                    "Type": "T8_MEAL_STEW",
+                    "Count": 2,
+                    "Quality": 0,
+                    "ActiveSpells": [],
+                    "PassiveSpells": [],
+                    "LegendarySoul": null
+                }
+            },
+            "Inventory": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            "Name": "selldream",
+            "Id": "stBka8o8Q9q5vK9xywI1Vw",
+            "GuildName": "No Picture",
+            "GuildId": "0IK7j2ieSMiO3ib6AZG2DQ",
+            "AllianceName": "",
+            "AllianceId": "",
+            "AllianceTag": "",
+            "Avatar": "AVATAR_WOLF_01",
+            "AvatarRing": "AVATARRING_AJ_PVP_01",
+            "DeathFame": 89721,
+            "KillFame": 0,
+            "FameRatio": 0.00,
+            "LifetimeStatistics": {
+                "PvE": {
+                    "Total": 0,
+                    "Royal": 0,
+                    "Outlands": 0,
+                    "Avalon": 0,
+                    "Hellgate": 0,
+                    "CorruptedDungeon": 0,
+                    "Mists": 0
+                },
+                "Gathering": {
+                    "Fiber": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Hide": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Ore": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Rock": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "Wood": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "All": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    }
+                },
+                "Crafting": {
+                    "Total": 0,
+                    "Royal": 0,
+                    "Outlands": 0,
+                    "Avalon": 0
+                },
+                "CrystalLeague": 0,
+                "FishingFame": 0,
+                "FarmingFame": 0,
+                "Timestamp": null
+            }
+        },
+        "TotalVictimKillFame": 89721,
+        "Location": null,
+        "Participants": [
+            {
+                "AverageItemPower": 1368.82947,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T5_MAIN_HOLYSTAFF_AVALON@3",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": {
+                        "Type": "T4_OFF_HORN_KEEPER@3",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Head": {
+                        "Type": "T6_HEAD_LEATHER_SET3@2",
+                        "Count": 1,
+                        "Quality": 2,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Armor": {
+                        "Type": "T4_ARMOR_CLOTH_AVALON@3",
+                        "Count": 1,
+                        "Quality": 2,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Shoes": {
+                        "Type": "T6_SHOES_LEATHER_SET1@1",
+                        "Count": 1,
+                        "Quality": 1,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Bag": {
+                        "Type": "T7_BAG",
+                        "Count": 1,
+                        "Quality": 1,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Cape": {
+                        "Type": "T4_CAPEITEM_FW_LYMHURST@1",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Mount": {
+                        "Type": "T5_MOUNT_HORSE",
+                        "Count": 1,
+                        "Quality": 2,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Potion": {
+                        "Type": "T7_POTION_STONESKIN",
+                        "Count": 5,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Food": {
+                        "Type": "T7_MEAL_OMELETTE",
+                        "Count": 1,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    }
+                },
+                "Inventory": [],
+                "Name": "sHoW3166",
+                "Id": "494pwvTATeWUkhTlpZZZ6A",
+                "GuildName": "Garden babys",
+                "GuildId": "8CsnzUAVR8C3G_DFU8L4Vg",
+                "AllianceName": "WCNM",
+                "AllianceId": "CpDk9RBqSvWstfLhTtj2Ng",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_05",
+                "AvatarRing": "AVATARRING_ADC_AUG2019",
+                "DeathFame": 0,
+                "KillFame": 0,
+                "FameRatio": 0.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                },
+                "DamageDone": 81.0,
+                "SupportHealingDone": 4788.0
+            },
+            {
+                "AverageItemPower": 1442.10413,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T6_2H_BOW_AVALON@2",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": {
+                        "Type": "T5_HEAD_LEATHER_SET3@2",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Armor": {
+                        "Type": "T6_ARMOR_CLOTH_SET1@1",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Shoes": {
+                        "Type": "T5_SHOES_LEATHER_SET1@2",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Bag": {
+                        "Type": "T5_BAG@2",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Cape": {
+                        "Type": "T4_CAPEITEM_SMUGGLER@3",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Mount": {
+                        "Type": "T5_MOUNT_HORSE",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Potion": {
+                        "Type": "T7_POTION_REVIVE",
+                        "Count": 3,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Food": {
+                        "Type": "T8_MEAL_STEW@1",
+                        "Count": 1,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    }
+                },
+                "Inventory": [],
+                "Name": "YourfaThre",
+                "Id": "UdMY60XxTAydd4HHq80vPw",
+                "GuildName": "Crazybabys",
+                "GuildId": "EPK7EdaGTe-al9PkplUVQw",
+                "AllianceName": "RAO",
+                "AllianceId": "qP9fEy8VSM-Z-EpzoiFAqA",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_AJ_CREATURES_01",
+                "AvatarRing": "AVATARRING_AJ_CREATURES_01",
+                "DeathFame": 0,
+                "KillFame": 0,
+                "FameRatio": 0.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                },
+                "DamageDone": 1607.0,
+                "SupportHealingDone": 0.0
+            },
+            {
+                "AverageItemPower": 1531.45837,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T6_2H_CROSSBOW_CANNON_AVALON@2",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": {
+                        "Type": "T6_HEAD_LEATHER_SET3@2",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Armor": {
+                        "Type": "T4_ARMOR_CLOTH_FEY@3",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Shoes": {
+                        "Type": "T7_SHOES_LEATHER_SET1@1",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Bag": {
+                        "Type": "T6_BAG@1",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Cape": {
+                        "Type": "T4_CAPEITEM_MORGANA@3",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Mount": {
+                        "Type": "T6_MOUNT_HORSE",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Potion": {
+                        "Type": "T7_POTION_REVIVE",
+                        "Count": 7,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Food": {
+                        "Type": "T8_MEAL_STEW@1",
+                        "Count": 1,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    }
+                },
+                "Inventory": [],
+                "Name": "Beartwo",
+                "Id": "wb3GF8XjSSmSAbjjtfu-NQ",
+                "GuildName": "A-W KING",
+                "GuildId": "Ej5qn4vsRp-jOOIzd9mjLA",
+                "AllianceName": "",
+                "AllianceId": "",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_AJ_ECONOMY_01",
+                "AvatarRing": "AVATARRING_ADC_TOKENLOCKED_ARCANE",
+                "DeathFame": 0,
+                "KillFame": 0,
+                "FameRatio": 0.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                },
+                "DamageDone": 1392.0,
+                "SupportHealingDone": 0.0
+            },
+            {
+                "AverageItemPower": 1373.49756,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T5_2H_FIRE_RINGPAIR_AVALON@2",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": {
+                        "Type": "T6_HEAD_CLOTH_KEEPER",
+                        "Count": 1,
+                        "Quality": 1,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Armor": {
+                        "Type": "T4_ARMOR_LEATHER_ROYAL@3",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Shoes": {
+                        "Type": "T6_SHOES_LEATHER_SET1@1",
+                        "Count": 1,
+                        "Quality": 2,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Bag": {
+                        "Type": "T4_BAG@2",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Cape": {
+                        "Type": "T4_CAPEITEM_SMUGGLER@3",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Mount": {
+                        "Type": "T5_MOUNT_HORSE",
+                        "Count": 1,
+                        "Quality": 2,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Potion": {
+                        "Type": "T7_POTION_REVIVE",
+                        "Count": 3,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "Food": {
+                        "Type": "T7_MEAL_OMELETTE",
+                        "Count": 2,
+                        "Quality": 0,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    }
+                },
+                "Inventory": [],
+                "Name": "lobel",
+                "Id": "C8k82AWkQcaAmZ3SfdDUcQ",
+                "GuildName": "A-W KING",
+                "GuildId": "Ej5qn4vsRp-jOOIzd9mjLA",
+                "AllianceName": "",
+                "AllianceId": "",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_02",
+                "AvatarRing": "RING1",
+                "DeathFame": 0,
+                "KillFame": 0,
+                "FameRatio": 0.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                },
+                "DamageDone": 869.0,
+                "SupportHealingDone": 0.0
+            }
+        ],
+        "GroupMembers": [
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T6_2H_CROSSBOW_CANNON_AVALON@2",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "Beartwo",
+                "Id": "wb3GF8XjSSmSAbjjtfu-NQ",
+                "GuildName": "A-W KING",
+                "GuildId": "Ej5qn4vsRp-jOOIzd9mjLA",
+                "AllianceName": "",
+                "AllianceId": "",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_AJ_ECONOMY_01",
+                "AvatarRing": "AVATARRING_ADC_TOKENLOCKED_ARCANE",
+                "DeathFame": 0,
+                "KillFame": 12817,
+                "FameRatio": 128170.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            },
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T6_2H_ARCANESTAFF@1",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "Kootain",
+                "Id": "XjCAvUcLQgCQn02fb7k9Fg",
+                "GuildName": "All The Villains",
+                "GuildId": "FSLSXN3LR5y_ENtf5KIcjw",
+                "AllianceName": "MEPD",
+                "AllianceId": "ibax7wH0QQCMbA1yYUJFOg",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_05",
+                "AvatarRing": "RING1",
+                "DeathFame": 0,
+                "KillFame": 12817,
+                "FameRatio": 128170.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            },
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T5_MAIN_HOLYSTAFF_AVALON@3",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "sHoW3166",
+                "Id": "494pwvTATeWUkhTlpZZZ6A",
+                "GuildName": "Garden babys",
+                "GuildId": "8CsnzUAVR8C3G_DFU8L4Vg",
+                "AllianceName": "WCNM",
+                "AllianceId": "CpDk9RBqSvWstfLhTtj2Ng",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_05",
+                "AvatarRing": "AVATARRING_ADC_AUG2019",
+                "DeathFame": 0,
+                "KillFame": 12817,
+                "FameRatio": 128170.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            },
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T5_2H_FIRE_RINGPAIR_AVALON@2",
+                        "Count": 1,
+                        "Quality": 4,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "lobel",
+                "Id": "C8k82AWkQcaAmZ3SfdDUcQ",
+                "GuildName": "A-W KING",
+                "GuildId": "Ej5qn4vsRp-jOOIzd9mjLA",
+                "AllianceName": "",
+                "AllianceId": "",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_02",
+                "AvatarRing": "RING1",
+                "DeathFame": 0,
+                "KillFame": 12817,
+                "FameRatio": 128170.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            },
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T5_2H_BOW_AVALON@3",
+                        "Count": 1,
+                        "Quality": 2,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "biejiaola1",
+                "Id": "ygKWua_XRFyfYexJ6tu18g",
+                "GuildName": "Crazybabys",
+                "GuildId": "EPK7EdaGTe-al9PkplUVQw",
+                "AllianceName": "RAO",
+                "AllianceId": "qP9fEy8VSM-Z-EpzoiFAqA",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_02",
+                "AvatarRing": "AVATARRING_AJ_CREATURES_01",
+                "DeathFame": 0,
+                "KillFame": 12817,
+                "FameRatio": 128170.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            },
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T6_2H_POLEHAMMER@1",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "BaoZzzz",
+                "Id": "4fws61YlSiSUEMUur6_Hfw",
+                "GuildName": "MENGXIN",
+                "GuildId": "FrgtpyejSqa2_zyM4WyXFQ",
+                "AllianceName": "OK",
+                "AllianceId": "vE2HbWprSBOt5LSFrkOZ3g",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_11",
+                "AvatarRing": "AVATARRING_ADC_AUG2019",
+                "DeathFame": 0,
+                "KillFame": 12817,
+                "FameRatio": 128170.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            },
+            {
+                "AverageItemPower": 0.0,
+                "Equipment": {
+                    "MainHand": {
+                        "Type": "T6_2H_BOW_AVALON@2",
+                        "Count": 1,
+                        "Quality": 3,
+                        "ActiveSpells": [],
+                        "PassiveSpells": [],
+                        "LegendarySoul": null
+                    },
+                    "OffHand": null,
+                    "Head": null,
+                    "Armor": null,
+                    "Shoes": null,
+                    "Bag": null,
+                    "Cape": null,
+                    "Mount": null,
+                    "Potion": null,
+                    "Food": null
+                },
+                "Inventory": [],
+                "Name": "YourfaThre",
+                "Id": "UdMY60XxTAydd4HHq80vPw",
+                "GuildName": "Crazybabys",
+                "GuildId": "EPK7EdaGTe-al9PkplUVQw",
+                "AllianceName": "RAO",
+                "AllianceId": "qP9fEy8VSM-Z-EpzoiFAqA",
+                "AllianceTag": "",
+                "Avatar": "AVATAR_AJ_CREATURES_01",
+                "AvatarRing": "AVATARRING_AJ_CREATURES_01",
+                "DeathFame": 0,
+                "KillFame": 12817,
+                "FameRatio": 128170.00,
+                "LifetimeStatistics": {
+                    "PvE": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0,
+                        "Hellgate": 0,
+                        "CorruptedDungeon": 0,
+                        "Mists": 0
+                    },
+                    "Gathering": {
+                        "Fiber": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Hide": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Ore": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Rock": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "Wood": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        },
+                        "All": {
+                            "Total": 0,
+                            "Royal": 0,
+                            "Outlands": 0,
+                            "Avalon": 0
+                        }
+                    },
+                    "Crafting": {
+                        "Total": 0,
+                        "Royal": 0,
+                        "Outlands": 0,
+                        "Avalon": 0
+                    },
+                    "CrystalLeague": 0,
+                    "FishingFame": 0,
+                    "FarmingFame": 0,
+                    "Timestamp": null
+                }
+            }
+        ],
+        "GvGMatch": null,
+        "BattleId": 453584403,
+        "KillArea": "OPEN_WORLD",
+        "Category": null,
+        "Type": "KILL"
+    }
+]

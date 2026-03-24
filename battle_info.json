@@ -1,0 +1,267 @@
+{
+    "id": 452820507,
+    "startTime": "2026-03-18T18:50:02.746573700Z",
+    "endTime": "2026-03-18T18:52:33.001804100Z",
+    "timeout": "2026-03-18T18:55:33.001804100Z",
+    "totalFame": 407304,
+    "totalKills": 4,
+    "clusterName": null,
+    "players": {
+        "VD0j1W6RSfqn9-2Lut1aug": {
+            "name": "JIANLONG2",
+            "kills": 0,
+            "deaths": 0,
+            "killFame": 45960,
+            "guildName": "B o S",
+            "guildId": "NCuU-M-sTc-XYGk1LrfdXg",
+            "allianceName": "sws",
+            "allianceId": "rYvWWu0sQYWk-ELmlvCmKw",
+            "id": "VD0j1W6RSfqn9-2Lut1aug"
+        },
+        "iBftgVCXR66Xb-efMe0TVw": {
+            "name": "NET41148",
+            "kills": 0,
+            "deaths": 1,
+            "killFame": 0,
+            "guildName": "Iron Dominian",
+            "guildId": "pAHsZnwvStCBPWizONtGQQ",
+            "allianceName": "Stark",
+            "allianceId": "Lz6TGDRMT4Sr92arRsirpQ",
+            "id": "iBftgVCXR66Xb-efMe0TVw"
+        },
+        "-ai3-nZuQzSQgNYu-xSBnw": {
+            "name": "BOWLDERyu",
+            "kills": 0,
+            "deaths": 0,
+            "killFame": 40353,
+            "guildName": "Dystopian",
+            "guildId": "Lk0boM__S2Wp11cFM7pBLA",
+            "allianceName": "",
+            "allianceId": "",
+            "id": "-ai3-nZuQzSQgNYu-xSBnw"
+        },
+        "lO_VbZdwQVKwwYg7XlCueg": {
+            "name": "Siksa",
+            "kills": 0,
+            "deaths": 1,
+            "killFame": 0,
+            "guildName": "Iron Dominian",
+            "guildId": "pAHsZnwvStCBPWizONtGQQ",
+            "allianceName": "Stark",
+            "allianceId": "Lz6TGDRMT4Sr92arRsirpQ",
+            "id": "lO_VbZdwQVKwwYg7XlCueg"
+        },
+        "1Y5QRf1oSAy3iYuRjc5U6w": {
+            "name": "Wuqing666",
+            "kills": 1,
+            "deaths": 0,
+            "killFame": 86313,
+            "guildName": "Mount Never-Old",
+            "guildId": "wvpPRAGyQLSkLVeWVk3k9A",
+            "allianceName": "cnm",
+            "allianceId": "oFNzy5mcRvu1mckA6zREEw",
+            "id": "1Y5QRf1oSAy3iYuRjc5U6w"
+        },
+        "kM7AnfmTSmK223a3t7EWQg": {
+            "name": "fulefule",
+            "kills": 0,
+            "deaths": 0,
+            "killFame": 47179,
+            "guildName": "The Wardens",
+            "guildId": "vPuWPWaaQ2mNb5iEB1IPvA",
+            "allianceName": "waf",
+            "allianceId": "WDpxo4iDRK6E-ohNUGzS_g",
+            "id": "kM7AnfmTSmK223a3t7EWQg"
+        },
+        "2xYDAoCmQpuKAR1ByKA2lA": {
+            "name": "Kafkumo",
+            "kills": 3,
+            "deaths": 0,
+            "killFame": 93139,
+            "guildName": "AAAAA",
+            "guildId": "ttIODVlOQE6KsGiTq7NVzw",
+            "allianceName": "NIHAO",
+            "allianceId": "BAAsM_rVT5C7g8Kj_e8Sgg",
+            "id": "2xYDAoCmQpuKAR1ByKA2lA"
+        },
+        "Tao-zULtTDSkNH6spOqR8g": {
+            "name": "YUWEIBA",
+            "kills": 0,
+            "deaths": 0,
+            "killFame": 47179,
+            "guildName": "Farm Or Die",
+            "guildId": "TyaBA_kTRq2IEldtFirf2A",
+            "allianceName": "FOD",
+            "allianceId": "8NRFprHaRRuQGLRPHB_VBQ",
+            "id": "Tao-zULtTDSkNH6spOqR8g"
+        },
+        "p6ISAYqgQe-e6yFGhrlTsQ": {
+            "name": "Rogu97",
+            "kills": 0,
+            "deaths": 1,
+            "killFame": 0,
+            "guildName": "RESPECTED FAMILY",
+            "guildId": "p4e7NDKpQG61Jx45pLz2Lw",
+            "allianceName": "",
+            "allianceId": "",
+            "id": "p6ISAYqgQe-e6yFGhrlTsQ"
+        },
+        "eVGy59HYRX-f9XfJbhSwmw": {
+            "name": "CHRI55",
+            "kills": 0,
+            "deaths": 1,
+            "killFame": 0,
+            "guildName": "RESPECTED FAMILY",
+            "guildId": "p4e7NDKpQG61Jx45pLz2Lw",
+            "allianceName": "",
+            "allianceId": "",
+            "id": "eVGy59HYRX-f9XfJbhSwmw"
+        },
+        "XjCAvUcLQgCQn02fb7k9Fg": {
+            "name": "Kootain",
+            "kills": 0,
+            "deaths": 0,
+            "killFame": 47179,
+            "guildName": "All The Villains",
+            "guildId": "FSLSXN3LR5y_ENtf5KIcjw",
+            "allianceName": "MEPD",
+            "allianceId": "ibax7wH0QQCMbA1yYUJFOg",
+            "id": "XjCAvUcLQgCQn02fb7k9Fg"
+        }
+    },
+    "guilds": {
+        "vPuWPWaaQ2mNb5iEB1IPvA": {
+            "name": "The Wardens",
+            "kills": 0,
+            "deaths": 0,
+            "killFame": 47179,
+            "alliance": "waf",
+            "allianceId": "WDpxo4iDRK6E-ohNUGzS_g",
+            "id": "vPuWPWaaQ2mNb5iEB1IPvA"
+        },
+        "p4e7NDKpQG61Jx45pLz2Lw": {
+            "name": "RESPECTED FAMILY",
+            "kills": 0,
+            "deaths": 2,
+            "killFame": 0,
+            "alliance": "",
+            "allianceId": "",
+            "id": "p4e7NDKpQG61Jx45pLz2Lw"
+        },
+        "TyaBA_kTRq2IEldtFirf2A": {
+            "name": "Farm Or Die",
+            "kills": 0,
+            "deaths": 0,
+            "killFame": 47179,
+            "alliance": "FOD",
+            "allianceId": "8NRFprHaRRuQGLRPHB_VBQ",
+            "id": "TyaBA_kTRq2IEldtFirf2A"
+        },
+        "ttIODVlOQE6KsGiTq7NVzw": {
+            "name": "AAAAA",
+            "kills": 3,
+            "deaths": 0,
+            "killFame": 93139,
+            "alliance": "NIHAO",
+            "allianceId": "BAAsM_rVT5C7g8Kj_e8Sgg",
+            "id": "ttIODVlOQE6KsGiTq7NVzw"
+        },
+        "pAHsZnwvStCBPWizONtGQQ": {
+            "name": "Iron Dominian",
+            "kills": 0,
+            "deaths": 2,
+            "killFame": 0,
+            "alliance": "Stark",
+            "allianceId": "Lz6TGDRMT4Sr92arRsirpQ",
+            "id": "pAHsZnwvStCBPWizONtGQQ"
+        },
+        "Lk0boM__S2Wp11cFM7pBLA": {
+            "name": "Dystopian",
+            "kills": 0,
+            "deaths": 0,
+            "killFame": 40353,
+            "alliance": "",
+            "allianceId": "",
+            "id": "Lk0boM__S2Wp11cFM7pBLA"
+        },
+        "FSLSXN3LR5y_ENtf5KIcjw": {
+            "name": "All The Villains",
+            "kills": 0,
+            "deaths": 0,
+            "killFame": 47179,
+            "alliance": "MEPD",
+            "allianceId": "ibax7wH0QQCMbA1yYUJFOg",
+            "id": "FSLSXN3LR5y_ENtf5KIcjw"
+        },
+        "NCuU-M-sTc-XYGk1LrfdXg": {
+            "name": "B o S",
+            "kills": 0,
+            "deaths": 0,
+            "killFame": 45960,
+            "alliance": "sws",
+            "allianceId": "rYvWWu0sQYWk-ELmlvCmKw",
+            "id": "NCuU-M-sTc-XYGk1LrfdXg"
+        },
+        "wvpPRAGyQLSkLVeWVk3k9A": {
+            "name": "Mount Never-Old",
+            "kills": 1,
+            "deaths": 0,
+            "killFame": 86313,
+            "alliance": "cnm",
+            "allianceId": "oFNzy5mcRvu1mckA6zREEw",
+            "id": "wvpPRAGyQLSkLVeWVk3k9A"
+        }
+    },
+    "alliances": {
+        "WDpxo4iDRK6E-ohNUGzS_g": {
+            "name": "waf",
+            "kills": 0,
+            "deaths": 0,
+            "killFame": 47179,
+            "id": "WDpxo4iDRK6E-ohNUGzS_g"
+        },
+        "8NRFprHaRRuQGLRPHB_VBQ": {
+            "name": "FOD",
+            "kills": 0,
+            "deaths": 0,
+            "killFame": 47179,
+            "id": "8NRFprHaRRuQGLRPHB_VBQ"
+        },
+        "oFNzy5mcRvu1mckA6zREEw": {
+            "name": "cnm",
+            "kills": 1,
+            "deaths": 0,
+            "killFame": 86313,
+            "id": "oFNzy5mcRvu1mckA6zREEw"
+        },
+        "BAAsM_rVT5C7g8Kj_e8Sgg": {
+            "name": "NIHAO",
+            "kills": 3,
+            "deaths": 0,
+            "killFame": 93139,
+            "id": "BAAsM_rVT5C7g8Kj_e8Sgg"
+        },
+        "ibax7wH0QQCMbA1yYUJFOg": {
+            "name": "MEPD",
+            "kills": 0,
+            "deaths": 0,
+            "killFame": 47179,
+            "id": "ibax7wH0QQCMbA1yYUJFOg"
+        },
+        "rYvWWu0sQYWk-ELmlvCmKw": {
+            "name": "sws",
+            "kills": 0,
+            "deaths": 0,
+            "killFame": 45960,
+            "id": "rYvWWu0sQYWk-ELmlvCmKw"
+        },
+        "Lz6TGDRMT4Sr92arRsirpQ": {
+            "name": "Stark",
+            "kills": 0,
+            "deaths": 2,
+            "killFame": 0,
+            "id": "Lz6TGDRMT4Sr92arRsirpQ"
+        }
+    },
+    "battle_TIMEOUT": 180
+}
